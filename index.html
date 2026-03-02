@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopLite • Ürünler</title>
+  <link rel="stylesheet" href="odev2_style.css" />
+</head>
+<body>
+  <!-- HEADER (sticky) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="ShopLite ana sayfa">ShopLite</a>
+
+      <nav class="nav" aria-label="Üst menü">
+        <a href="#" class="nav-link">Ana Sayfa</a>
+        <a href="#" class="nav-link active" aria-current="page">Ürünler</a>
+        <a href="#" class="nav-link">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1 id="hero-title">Günlük ihtiyaçlar, tek sayfada.</h1>
+        <p class="muted">
+          Responsive “Ürün Listeleme” arayüzü: Grid + Flex, hover/focus durumları ve CSS değişkenleriyle
+          sade ama tutarlı bir tasarım.
+        </p>
+        <a class="btn btn-primary" href="#products">İncele</a>
+      </div>
+
+      <div class="hero-card" aria-hidden="true">
+        <div class="hero-badge">Yeni Sezon</div>
+        <div class="hero-metric">
+          <div class="metric-title">Öne Çıkan</div>
+          <div class="metric-value">8 Ürün</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER ROW -->
+  <section class="container filters" aria-label="Filtreler">
+    <div class="search">
+      <label class="sr-only" for="q">Ürün ara</label>
+      <input id="q" name="q" type="search" placeholder="Ürün ara (ör. kahve, kulaklık…)" />
+    </div>
+
+    <div class="chips" role="list" aria-label="Hızlı filtreler">
+      <button class="chip" type="button">Yeni</button>
+      <button class="chip" type="button">Popüler</button>
+      <button class="chip" type="button">İndirimli</button>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <main class="container" id="products">
+    <h2 class="section-title">Ürünler</h2>
+
+    <section class="grid" aria-label="Ürün listesi">
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Aurora Kulaklık</h3>
+        <p class="card-desc">Hafif tasarım, günlük kullanım için net ses.</p>
+        <div class="card-meta">
+          <span class="price">₺899</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Nova Kahve Termosu</h3>
+        <p class="card-desc">Isıyı uzun süre korur, sızdırmaz kapak.</p>
+        <div class="card-meta">
+          <span class="price">₺549</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Lumen Masa Lambası</h3>
+        <p class="card-desc">Sıcak ışık, çalışma masasına şık dokunuş.</p>
+        <div class="card-meta">
+          <span class="price">₺1.199</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Pulse Akıllı Bileklik</h3>
+        <p class="card-desc">Adım takibi, uyku izleme, bildirimler.</p>
+        <div class="card-meta">
+          <span class="price">₺1.499</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Orbit USB-C Hub</h3>
+        <p class="card-desc">HDMI + USB + kart okuyucu, tek adaptörde.</p>
+        <div class="card-meta">
+          <span class="price">₺749</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Breeze Mini Fan</h3>
+        <p class="card-desc">Sessiz serinlik, taşınabilir ve şarjlı.</p>
+        <div class="card-meta">
+          <span class="price">₺399</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Stone Not Defteri</h3>
+        <p class="card-desc">Kalın sayfalar, pürüzsüz yazım deneyimi.</p>
+        <div class="card-meta">
+          <span class="price">₺179</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <h3 class="card-title">Aero Su Şişesi</h3>
+        <p class="card-desc">BPA içermez, spor ve kamp için ideal.</p>
+        <div class="card-meta">
+          <span class="price">₺229</span>
+          <button class="btn btn-secondary" type="button">Sepete Ekle</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© 2026 ShopLite • Tüm hakları saklıdır.</p>
+      <div class="footer-links" aria-label="Alt linkler">
+        <a href="#" class="footer-link">Gizlilik</a>
+        <a href="#" class="footer-link">Destek</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
